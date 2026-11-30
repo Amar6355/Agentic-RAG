@@ -1,0 +1,47 @@
+[
+  {
+    "id": "5cec9dbb-5e43-4f5a-8b95-7596fd622907",
+    "filename": "Anas_Khan_Resume.docx",
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "uploadedAt": "2026-05-26T23:24:04.243Z",
+    "chunkCount": 9,
+    "collection": "agentic_rag",
+    "sizeBytes": 11703
+  },
+  {
+    "id": "677ca4c7-13e9-4874-9cc6-e4825aef51b3",
+    "filename": "8-sem-syllabus.pdf.docx",
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "uploadedAt": "2026-05-26T23:24:28.977Z",
+    "chunkCount": 14,
+    "collection": "agentic_rag",
+    "sizeBytes": 19038
+  },
+  {
+    "id": "2dc8e0b8-bb70-4082-84db-fe98c10c4f3f",
+    "filename": "8-sem-syllabus.pdf.pdf",
+    "mimeType": "application/pdf",
+    "uploadedAt": "2026-05-26T23:28:20.993Z",
+    "chunkCount": 30,
+    "collection": "agentic_rag",
+    "sizeBytes": 275646
+  },
+  {
+    "id": "36951c6a-cbf9-4210-8baa-4db000395409",
+    "filename": "8-sem-syllabus.pdf.pdf",
+    "mimeType": "application/pdf",
+    "uploadedAt": "2026-06-05T15:45:32.854Z",
+    "chunkCount": 30,
+    "collection": "agentic_rag",
+    "sizeBytes": 275646
+  },
+  {
+    "id": "146dc883-1f28-4cca-b338-063083f22804",
+    "filename": "doc1.txt",
+    "mimeType": "text/plain",
+    "uploadedAt": "2026-06-05T16:35:31.511Z",
+    "chunkCount": 12,
+    "collection": "agentic_rag",
+    "sizeBytes": 5158
+  }
+]
